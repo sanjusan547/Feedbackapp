@@ -1,0 +1,18 @@
+/* Center the form vertically and horizontally */
+.signin-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f8f9fa; /* Light gray background */
+  padding: 20px;
+  width:100%
+
+}
+
+/* Limit form width and add shadow */
+.signin-form {
+  width: 100%;
+  max-width: 400px;
+}
